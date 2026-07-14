@@ -1,4 +1,4 @@
-# Curvas de um Resistor MOSFET
+# Curvas de um Transistor MOSFET
 
 Esse código em Matlab foi realizado para a matéria de Laboratório Integrado com o objetivo de observar como cada valor de Vgs (tensão porta-fonte) e Vds (tensão dreno-fonte) afeta o iD (correntes de dreno), tanto no tríodo quanto na saturação do transistor MOSFET. Para a visualização, é criado um gráfico que mostra as diferentes curvas formadas.
 
